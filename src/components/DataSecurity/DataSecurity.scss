@@ -1,0 +1,118 @@
+@import '../../variables';
+
+.data-security {
+  padding: 100px 20px;
+  background-color: white;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  &__content {
+    text-align: left;
+  }
+
+  &__title {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 24px 0;
+    color: $text-dark;
+  }
+
+  &__description {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 0 32px 0;
+    color: $text-dark;
+  }
+
+  &__illustration {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &__icons {
+    position: relative;
+    width: 400px;
+    height: 400px;
+  }
+
+  &__icon {
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #4F9CF9 0%, #7E57C2 100%);
+
+    &--1 {
+      width: 60px;
+      height: 60px;
+      top: 10%;
+      left: 10%;
+      background: linear-gradient(135deg, #FFD93D 0%, #FFA726 100%);
+    }
+
+    &--2 {
+      width: 80px;
+      height: 80px;
+      top: 20%;
+      right: 15%;
+      background: linear-gradient(135deg, #4F9CF9 0%, #4FC3F7 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      &::after {
+        content: '📊';
+        font-size: 32px;
+      }
+    }
+
+    &--3 {
+      width: 70px;
+      height: 70px;
+      bottom: 25%;
+      left: 5%;
+      background: linear-gradient(135deg, #6BCB77 0%, #4FC3F7 100%);
+    }
+
+    &--4 {
+      width: 90px;
+      height: 90px;
+      bottom: 10%;
+      right: 10%;
+      background: linear-gradient(135deg, #7E57C2 0%, #4F9CF9 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      &::after {
+        content: '🎨';
+        font-size: 40px;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 60px 20px;
+
+    &__container {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    &__title {
+      font-size: 36px;
+    }
+
+    &__icons {
+      width: 300px;
+      height: 300px;
+    }
+  }
+}

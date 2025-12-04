@@ -1,0 +1,130 @@
+@import '../../variables';
+
+.work-together {
+  padding: 100px 20px;
+  background-color: white;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  &__icons {
+    position: relative;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &__icon {
+    position: absolute;
+    border-radius: 50%;
+
+    &--red {
+      width: 50px;
+      height: 50px;
+      background-color: #FF6B6B;
+      top: 10%;
+      left: 10%;
+    }
+
+    &--blue-light {
+      width: 40px;
+      height: 40px;
+      background-color: #4FC3F7;
+      top: 15%;
+      right: 15%;
+    }
+
+    &--yellow {
+      width: 45px;
+      height: 45px;
+      background-color: #FFD93D;
+      top: 35%;
+      left: 20%;
+    }
+
+    &--green {
+      width: 50px;
+      height: 50px;
+      background-color: #6BCB77;
+      bottom: 30%;
+      left: 5%;
+    }
+
+    &--blue {
+      width: 55px;
+      height: 55px;
+      background-color: #4F9CF9;
+      bottom: 15%;
+      left: 25%;
+    }
+
+    &--orange {
+      width: 50px;
+      height: 50px;
+      background-color: #FFA726;
+      top: 40%;
+      right: 10%;
+    }
+
+    &--purple {
+      width: 40px;
+      height: 40px;
+      background-color: #7E57C2;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      &::after {
+        content: '✦';
+        color: white;
+        font-size: 20px;
+      }
+    }
+  }
+
+  &__content {
+    text-align: left;
+  }
+
+  &__title {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 24px 0;
+    color: $text-dark;
+  }
+
+  &__description {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 0 32px 0;
+    color: $text-dark;
+  }
+
+  @media (max-width: 768px) {
+    padding: 60px 20px;
+
+    &__container {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    &__icons {
+      height: 300px;
+    }
+
+    &__title {
+      font-size: 36px;
+    }
+  }
+}

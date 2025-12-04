@@ -1,0 +1,135 @@
+@import '../../variables';
+
+.pricing {
+  padding: 100px 20px;
+  background-color: white;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  &__header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  &__title {
+    font-size: 56px;
+    font-weight: 700;
+    margin: 0 0 16px 0;
+    color: $text-dark;
+  }
+
+  &__subtitle {
+    font-size: 16px;
+    line-height: 1.6;
+    color: $text-dark;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  &__plans {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+
+  &__card {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    &--highlighted {
+      background-color: $primary-color;
+      color: white;
+      transform: scale(1.05);
+
+      .pricing__plan-name,
+      .pricing__price,
+      .pricing__plan-description,
+      .pricing__feature {
+        color: white;
+      }
+
+      .pricing__feature-icon {
+        color: $secondary-color;
+      }
+    }
+  }
+
+  &__plan-name {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 16px 0;
+    color: $text-dark;
+  }
+
+  &__price {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+    color: $text-dark;
+  }
+
+  &__plan-description {
+    font-size: 14px;
+    margin: 0 0 24px 0;
+    color: $text-dark;
+  }
+
+  &__features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 32px 0;
+    flex: 1;
+  }
+
+  &__feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+    color: $text-dark;
+  }
+
+  &__feature-icon {
+    color: $primary-color;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  &__button {
+    width: 100%;
+  }
+
+  @media (max-width: 1024px) {
+    &__plans {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    &__card--highlighted {
+      transform: scale(1);
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 60px 20px;
+
+    &__title {
+      font-size: 36px;
+    }
+  }
+}

@@ -1,0 +1,53 @@
+@import '../../variables';
+
+.your-work {
+  background-color: $primary-color;
+  color: white;
+  padding: 100px 20px;
+  position: relative;
+  overflow: hidden;
+
+  // Decorative pattern background
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image:
+      radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.05) 0%, transparent 50%),
+      radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  &__container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  &__title {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 24px 0;
+  }
+
+  &__description {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 0 32px 0;
+    opacity: 0.9;
+  }
+
+  @media (max-width: 768px) {
+    padding: 60px 20px;
+
+    &__title {
+      font-size: 36px;
+    }
+  }
+}

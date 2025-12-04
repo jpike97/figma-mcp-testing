@@ -1,0 +1,64 @@
+@import '../../variables';
+
+.project-management {
+  padding: 100px 20px;
+  background-color: white;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  &__content {
+    text-align: left;
+  }
+
+  &__title {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 24px 0;
+    color: $text-dark;
+  }
+
+  &__description {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 0 32px 0;
+    color: $text-dark;
+  }
+
+  &__image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &__placeholder {
+    width: 100%;
+    height: 350px;
+    background-color: $primary-color-100;
+    border-radius: 8px;
+  }
+
+  @media (max-width: 768px) {
+    padding: 60px 20px;
+
+    &__container {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    &__title {
+      font-size: 36px;
+    }
+
+    &__placeholder {
+      height: 250px;
+    }
+  }
+}

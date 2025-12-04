@@ -1,0 +1,49 @@
+@import '../../variables';
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: $font-family;
+
+  &--primary {
+    background-color: #4F9CF9;
+    color: white;
+
+    &:hover {
+      background-color: #3d8de6;
+      transform: translateY(-2px);
+    }
+  }
+
+  &--secondary {
+    background-color: transparent;
+    color: $primary-color;
+    border: 1px solid $primary-color;
+
+    &:hover {
+      background-color: rgba(4, 56, 115, 0.05);
+    }
+  }
+
+  &--light {
+    background-color: white;
+    color: $primary-color;
+
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.9);
+    }
+  }
+
+  &__icon {
+    display: flex;
+    align-items: center;
+  }
+}
